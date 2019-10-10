@@ -18,9 +18,11 @@
 * [RenPy SDK](https://www.renpy.org/release/7.2.0)
 
 ## Steps to follow:
-1. Download the RenPy version corresponding to your operating system, and then extract it. 
+1. Download the RenPy version corresponding to your operating system, and then extract it.
 ![](https://i.imgur.com/62VdoRH.png)
-2. Move the folder from the game into the generated folder after extracting the SDK, and then execute it. 
+2. Move the folder from the game into the generated folder after extracting the SDK, and then execute it.
+
+
 ![](https://i.imgur.com/QqlBFfz.png)
 ![](https://i.imgur.com/roPV5Yu.jpg)
 3. Click on the name with the video game folder (in this case, “DDLC-1.1.1-pc”) and then click on “Generate Translations”. 
