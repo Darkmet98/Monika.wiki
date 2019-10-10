@@ -22,13 +22,13 @@
 ![](https://i.imgur.com/62VdoRH.png)
 2. Move the folder from the game into the generated folder after extracting the SDK, and then execute it. 
 ![](https://i.imgur.com/QqlBFfz.png)
-![](https://i.imgur.com/3g9eMEZ.png)
+![](https://i.imgur.com/roPV5Yu.jpg)
 3. Click on the name with the video game folder (in this case, “DDLC-1.1.1-pc”) and then click on “Generate Translations”. 
-![](https://i.imgur.com/v26B2Ly.png)
+![](https://i.imgur.com/DG93vGn.jpg)
 4. Write your preferred language and then click once more on “Generate Translations”.
-![](https://i.imgur.com/SvEEIJv.png)
+![](https://i.imgur.com/Xi8Os3M.jpg)
 5. Wait for a bit and, once this window pops up, proceed on to the next step.
-![](https://i.imgur.com/pw3GJVU.png)
+![](https://i.imgur.com/id9LmRg.jpg)
 
 # 3º Use Monika to export and import the files
 
