@@ -78,7 +78,27 @@
 ![](https://i.imgur.com/vRBAet1.png)
 ![](https://i.imgur.com/Pxs0AW1.png)
 
-# 4º Insert the language selector into the video game. 
+# You can now follow two routes: either insert a language selector, or force the game to read your specific language.
+
+# 4º Route 1 - Force the game to read your specific language
+
+## Steps to follow
+
+1.  At the "game" folder of the video game, open the "options.rpy" file.
+
+![](https://i.imgur.com/mLl63y0.png)
+
+2. Insert at the very top of the file these two lines (change "Spanish" for your preferred language):
+
+*     define config.default_language = "Spanish"
+*     define config.language = "Spanish"
+
+![](https://i.imgur.com/9zb0yH6.png)
+
+3. Then, save the file.
+
+
+# 4º Route 2 - Insert the language selector into the video game. 
 
 ## Steps to follow
 
@@ -99,13 +119,15 @@
 *             textbutton _("Spanish") action Language("Spanish")
 ![](https://i.imgur.com/EVgysYh.png)
 * (Change “Spanish” to your preferred language).
- 
+
+4. Start the game, go to Settings and select your language. 
+![](https://i.imgur.com/pusUwCb.png)
+
+
 # 5º- Checking the edits
 
 ## Steps to follow
 
-1. Start the game, go to Settings and select your language. 
-![](https://i.imgur.com/pusUwCb.png)
-2. Then, start a “New Game”.
+* Start the game and then check if everything is working as it should.
 ![](https://i.imgur.com/igJQg3u.png)
 
