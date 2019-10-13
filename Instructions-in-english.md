@@ -50,7 +50,7 @@
 ![](https://i.imgur.com/WsStQX5.png)
 5. At first, you may find some names in “scripts”, but not all of them. If you look for more names in “definitions” by, for example, searching for the “define mc” string, you will find the missing ones: 
 ![](https://i.imgur.com/SZwPB5P.png)
-6. Now that you know who is saying what, write the character names in the “Characters.map” file like this: tag=nombre
+6. Now that you know who is saying what, write the character names in the “Characters.map” file like this: tag=name
 
 
 ![](https://i.imgur.com/uKJ0kag.png)
