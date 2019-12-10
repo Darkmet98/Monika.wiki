@@ -5,3 +5,4 @@ Select your language in "Pages" on the right window and start translating your f
 # Credits
 * Darkmet98: Spanish translation.
 * Shiryu: English translation.
+* Liquid_S!: Italian translation.
